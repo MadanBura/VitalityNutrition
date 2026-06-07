@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vitality.nutrition.controller.AuthControllerTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-06-07T15:37:18" hostname="Madan.local" time="0.735">
+  <properties/>
+  <testcase name="testRegisterInvalidEmail()" classname="com.vitality.nutrition.controller.AuthControllerTest" time="0.406"/>
+  <testcase name="testRegisterInvalidPassword()" classname="com.vitality.nutrition.controller.AuthControllerTest" time="0.014"/>
+  <testcase name="testLoginSuccess()" classname="com.vitality.nutrition.controller.AuthControllerTest" time="0.209"/>
+  <testcase name="testLoginBadCredentials()" classname="com.vitality.nutrition.controller.AuthControllerTest" time="0.007"/>
+  <testcase name="testRegisterInvalidUsername()" classname="com.vitality.nutrition.controller.AuthControllerTest" time="0.005"/>
+  <testcase name="testRegisterSuccess()" classname="com.vitality.nutrition.controller.AuthControllerTest" time="0.091"/>
+  <system-out><![CDATA[21:07:15.261 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.vitality.nutrition.controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:07:15.321 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.vitality.nutrition.VitalityNutritionApplication for test class com.vitality.nutrition.controller.AuthControllerTest
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.0)
+
+2026-06-07T21:07:15.548+05:30  INFO 42286 --- [    Test worker] c.v.n.controller.AuthControllerTest      : Starting AuthControllerTest using Java 17.0.16 with PID 42286 (started by apple in /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/Backend-mobile_springboot)
+2026-06-07T21:07:15.549+05:30  INFO 42286 --- [    Test worker] c.v.n.controller.AuthControllerTest      : No active profile set, falling back to 1 default profile: "default"
+2026-06-07T21:07:16.019+05:30  INFO 42286 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-07T21:07:16.051+05:30  INFO 42286 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 27 ms. Found 4 JPA repository interfaces.
+2026-06-07T21:07:16.395+05:30  INFO 42286 --- [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-07T21:07:16.438+05:30  INFO 42286 --- [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-06-07T21:07:16.462+05:30  INFO 42286 --- [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-07T21:07:16.634+05:30  INFO 42286 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-07T21:07:16.648+05:30  INFO 42286 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-07T21:07:16.745+05:30  INFO 42286 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-06-07T21:07:16.746+05:30  INFO 42286 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-07T21:07:16.761+05:30  WARN 42286 --- [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-07T21:07:17.282+05:30  INFO 42286 --- [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists food_allergens cascade 
+Hibernate: drop table if exists food_items cascade 
+Hibernate: drop table if exists meal_logs cascade 
+Hibernate: drop table if exists user_allergens cascade 
+Hibernate: drop table if exists user_dietary_preferences cascade 
+Hibernate: drop table if exists user_medical_conditions cascade 
+Hibernate: drop table if exists user_metrics cascade 
+Hibernate: drop table if exists users cascade 
+Hibernate: create table food_allergens (food_item_id bigint not null, allergen_name varchar(255))
+Hibernate: create table food_items (calories integer, carb_grams integer, fat_grams integer, protein_grams integer, id bigint generated by default as identity, barcode varchar(255) unique, category varchar(255), name varchar(255) not null, primary key (id))
+Hibernate: create table meal_logs (calories integer, carb_grams integer, date date not null, fat_grams integer, protein_grams integer, serving_multiplier float(24), id bigint generated by default as identity, user_id bigint not null, meal_type varchar(255) not null, title varchar(255) not null, primary key (id))
+Hibernate: create table user_allergens (user_metrics_id bigint not null, allergen_name varchar(255))
+Hibernate: create table user_dietary_preferences (user_metrics_id bigint not null, preference_name varchar(255))
+Hibernate: create table user_medical_conditions (user_metrics_id bigint not null, condition_name varchar(255))
+Hibernate: create table user_metrics (age_years integer, height_cm float(24), weight_kg float(24), id bigint generated by default as identity, user_id bigint not null unique, activity_level varchar(255), biological_sex varchar(255), target_goal varchar(255), primary key (id))
+Hibernate: create table users (id bigint generated by default as identity, email varchar(255) not null unique, name varchar(255) not null, password varchar(255) not null, role varchar(255) not null, primary key (id))
+Hibernate: alter table if exists food_allergens add constraint FKdhbird14x1qxh4nhrppypoprj foreign key (food_item_id) references food_items
+Hibernate: alter table if exists meal_logs add constraint FKp3xr0rnprrvb2yy6bbc3uypk9 foreign key (user_id) references users
+Hibernate: alter table if exists user_allergens add constraint FKq1og4e5kvlx1supx04tluhul0 foreign key (user_metrics_id) references user_metrics
+Hibernate: alter table if exists user_dietary_preferences add constraint FKee0wlb4js4btdt0vy7j2451v1 foreign key (user_metrics_id) references user_metrics
+Hibernate: alter table if exists user_medical_conditions add constraint FKa15j1md3gvwcgfxo7ithy26r9 foreign key (user_metrics_id) references user_metrics
+Hibernate: alter table if exists user_metrics add constraint FK65c9asnnjs3q0lktqj103mvcv foreign key (user_id) references users
+2026-06-07T21:07:17.313+05:30  INFO 42286 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+Hibernate: select count(*) from food_items fi1_0
+Hibernate: insert into food_items (barcode,calories,carb_grams,category,fat_grams,name,protein_grams,id) values (?,?,?,?,?,?,?,default)
+Hibernate: insert into food_items (barcode,calories,carb_grams,category,fat_grams,name,protein_grams,id) values (?,?,?,?,?,?,?,default)
+Hibernate: insert into food_items (barcode,calories,carb_grams,category,fat_grams,name,protein_grams,id) values (?,?,?,?,?,?,?,default)
+Hibernate: insert into food_items (barcode,calories,carb_grams,category,fat_grams,name,protein_grams,id) values (?,?,?,?,?,?,?,default)
+Hibernate: insert into food_items (barcode,calories,carb_grams,category,fat_grams,name,protein_grams,id) values (?,?,?,?,?,?,?,default)
+Hibernate: insert into food_items (barcode,calories,carb_grams,category,fat_grams,name,protein_grams,id) values (?,?,?,?,?,?,?,default)
+Hibernate: insert into food_items (barcode,calories,carb_grams,category,fat_grams,name,protein_grams,id) values (?,?,?,?,?,?,?,default)
+Hibernate: insert into food_allergens (food_item_id,allergen_name) values (?,?)
+Hibernate: insert into food_allergens (food_item_id,allergen_name) values (?,?)
+2026-06-07T21:07:17.827+05:30  WARN 42286 --- [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-07T21:07:18.079+05:30  INFO 42286 --- [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-06-07T21:07:18.117+05:30  INFO 42286 --- [    Test worker] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3943c449, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@26c09f3f, org.springframework.security.web.context.SecurityContextHolderFilter@3be4e71c, org.springframework.security.web.header.HeaderWriterFilter@7277fa93, org.springframework.web.filter.CorsFilter@37d92db4, org.springframework.security.web.authentication.logout.LogoutFilter@71c16f67, com.vitality.nutrition.config.JwtFilter@3eb29382, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@763e1ec9, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2d8a45a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7fa9e773, org.springframework.security.web.session.SessionManagementFilter@2094a7be, org.springframework.security.web.access.ExceptionTranslationFilter@3c1fe350, org.springframework.security.web.access.intercept.AuthorizationFilter@462ccaa8]
+2026-06-07T21:07:18.383+05:30  INFO 42286 --- [    Test worker] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-06-07T21:07:18.383+05:30  INFO 42286 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-07T21:07:18.384+05:30  INFO 42286 --- [    Test worker] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-06-07T21:07:18.421+05:30  INFO 42286 --- [    Test worker] c.v.n.controller.AuthControllerTest      : Started AuthControllerTest in 3.028 seconds (process running for 3.763)
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+Hibernate: insert into users (email,name,password,role,id) values (?,?,?,?,default)
+Hibernate: insert into user_metrics (activity_level,age_years,biological_sex,height_cm,target_goal,user_id,weight_kg,id) values (?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: select u1_0.id from users u1_0 where u1_0.email=? fetch first ? rows only
+Hibernate: insert into users (email,name,password,role,id) values (?,?,?,?,default)
+Hibernate: insert into user_metrics (activity_level,age_years,biological_sex,height_cm,target_goal,user_id,weight_kg,id) values (?,?,?,?,?,?,?,default)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

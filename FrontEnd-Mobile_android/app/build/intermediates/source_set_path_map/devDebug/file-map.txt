@@ -1,0 +1,76 @@
+com.vitality.nutrition.app-jetified-room-ktx-2.6.1-0 /Users/apple/.gradle/caches/transforms-3/004a5819a6405e173eb8860125fdee54/transformed/jetified-room-ktx-2.6.1/res
+com.vitality.nutrition.app-jetified-customview-poolingcontainer-1.0.0-1 /Users/apple/.gradle/caches/transforms-3/09d949fee394428ab6132ec552ec6d0d/transformed/jetified-customview-poolingcontainer-1.0.0/res
+com.vitality.nutrition.app-jetified-material-icons-core-release-2 /Users/apple/.gradle/caches/transforms-3/0adbee7179832cccb679245f9ef7d99f/transformed/jetified-material-icons-core-release/res
+com.vitality.nutrition.app-jetified-lifecycle-viewmodel-ktx-2.7.0-3 /Users/apple/.gradle/caches/transforms-3/11107656ba3f829700bf18dafc92ddb3/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/res
+com.vitality.nutrition.app-room-runtime-2.6.1-4 /Users/apple/.gradle/caches/transforms-3/18f006c052c92d9367febe4ed1c5f0e0/transformed/room-runtime-2.6.1/res
+com.vitality.nutrition.app-jetified-core-ktx-1.13.0-5 /Users/apple/.gradle/caches/transforms-3/1bb9a63850a838863bb40405f3b95cc2/transformed/jetified-core-ktx-1.13.0/res
+com.vitality.nutrition.app-transition-1.5.0-6 /Users/apple/.gradle/caches/transforms-3/1fadbabd2e7bbcf309146033769ee6fa/transformed/transition-1.5.0/res
+com.vitality.nutrition.app-jetified-ui-unit-release-7 /Users/apple/.gradle/caches/transforms-3/233b591a74194d862388f80187383b9f/transformed/jetified-ui-unit-release/res
+com.vitality.nutrition.app-jetified-ui-tooling-release-8 /Users/apple/.gradle/caches/transforms-3/23dd1595cc53c032f33026275ccefc4f/transformed/jetified-ui-tooling-release/res
+com.vitality.nutrition.app-fragment-1.5.1-9 /Users/apple/.gradle/caches/transforms-3/24bc9717ada4fa9de4fc8fa3049108ff/transformed/fragment-1.5.1/res
+com.vitality.nutrition.app-material-1.12.0-10 /Users/apple/.gradle/caches/transforms-3/25ea2f0a3693520f04e49fa946107120/transformed/material-1.12.0/res
+com.vitality.nutrition.app-jetified-material-release-11 /Users/apple/.gradle/caches/transforms-3/278271b477e2bad10eb726d76ce9732d/transformed/jetified-material-release/res
+com.vitality.nutrition.app-jetified-ui-util-release-12 /Users/apple/.gradle/caches/transforms-3/2e5f1322fcff9d694444449095aea926/transformed/jetified-ui-util-release/res
+com.vitality.nutrition.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-13 /Users/apple/.gradle/caches/transforms-3/30d60661da067256e6a95ba03eb788d7/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.vitality.nutrition.app-jetified-ui-graphics-release-14 /Users/apple/.gradle/caches/transforms-3/3285699a5b8e69133fc669b268215852/transformed/jetified-ui-graphics-release/res
+com.vitality.nutrition.app-jetified-navigation-compose-2.7.7-15 /Users/apple/.gradle/caches/transforms-3/32ec624ee531b042428592a894ce0a38/transformed/jetified-navigation-compose-2.7.7/res
+com.vitality.nutrition.app-drawerlayout-1.1.1-16 /Users/apple/.gradle/caches/transforms-3/38ab2d9ae8a517726ed22f07c9185f78/transformed/drawerlayout-1.1.1/res
+com.vitality.nutrition.app-jetified-appcompat-resources-1.6.1-17 /Users/apple/.gradle/caches/transforms-3/3ba5e1d5002388811a65e6df4f1b5d46/transformed/jetified-appcompat-resources-1.6.1/res
+com.vitality.nutrition.app-jetified-viewpager2-1.0.0-18 /Users/apple/.gradle/caches/transforms-3/3d926e30d47cd7f2d708e4f9fe6e24f2/transformed/jetified-viewpager2-1.0.0/res
+com.vitality.nutrition.app-jetified-runtime-saveable-release-19 /Users/apple/.gradle/caches/transforms-3/3f555ec06ac08accfc5b18ca11a9d5da/transformed/jetified-runtime-saveable-release/res
+com.vitality.nutrition.app-lifecycle-viewmodel-2.7.0-20 /Users/apple/.gradle/caches/transforms-3/4218b47a192231c2ed6c2607bfaa72c5/transformed/lifecycle-viewmodel-2.7.0/res
+com.vitality.nutrition.app-jetified-lifecycle-runtime-ktx-2.7.0-21 /Users/apple/.gradle/caches/transforms-3/44e41a381b0b0fcfdc5329c77e7d9d21/transformed/jetified-lifecycle-runtime-ktx-2.7.0/res
+com.vitality.nutrition.app-lifecycle-livedata-2.7.0-22 /Users/apple/.gradle/caches/transforms-3/44f34fa87662a761fa948d198cb090fc/transformed/lifecycle-livedata-2.7.0/res
+com.vitality.nutrition.app-constraintlayout-2.0.1-23 /Users/apple/.gradle/caches/transforms-3/4655fd0d63e2a0c052ebcbc688dec5de/transformed/constraintlayout-2.0.1/res
+com.vitality.nutrition.app-jetified-savedstate-ktx-1.2.1-24 /Users/apple/.gradle/caches/transforms-3/476848d3d820270d9392063ff3a7e055/transformed/jetified-savedstate-ktx-1.2.1/res
+com.vitality.nutrition.app-jetified-material-ripple-release-25 /Users/apple/.gradle/caches/transforms-3/49ada51f7d3a4dcf2c29d05dec05cb7a/transformed/jetified-material-ripple-release/res
+com.vitality.nutrition.app-jetified-foundation-release-26 /Users/apple/.gradle/caches/transforms-3/4dee1e636e23fd49f50c6ed5fad4102e/transformed/jetified-foundation-release/res
+com.vitality.nutrition.app-jetified-coil-base-2.5.0-27 /Users/apple/.gradle/caches/transforms-3/4e386a44504d1b27e2fbf1a57865a58b/transformed/jetified-coil-base-2.5.0/res
+com.vitality.nutrition.app-jetified-lifecycle-process-2.7.0-28 /Users/apple/.gradle/caches/transforms-3/508d00bee7b2932859f058a13941c0a7/transformed/jetified-lifecycle-process-2.7.0/res
+com.vitality.nutrition.app-jetified-ui-release-29 /Users/apple/.gradle/caches/transforms-3/50ac114bac1f3f4792e816e81f92f3ba/transformed/jetified-ui-release/res
+com.vitality.nutrition.app-jetified-ui-test-manifest-1.5.4-30 /Users/apple/.gradle/caches/transforms-3/523bcf43a7483afcb6743411296d64ef/transformed/jetified-ui-test-manifest-1.5.4/res
+com.vitality.nutrition.app-navigation-runtime-ktx-2.7.7-31 /Users/apple/.gradle/caches/transforms-3/52449e3e52d548d4deb76f7d9ee6e3c0/transformed/navigation-runtime-ktx-2.7.7/res
+com.vitality.nutrition.app-core-1.13.0-32 /Users/apple/.gradle/caches/transforms-3/54c786bb1c7127bd2e80d18968db0d68/transformed/core-1.13.0/res
+com.vitality.nutrition.app-recyclerview-1.1.0-33 /Users/apple/.gradle/caches/transforms-3/6147bf0539b871827d42e477194c8177/transformed/recyclerview-1.1.0/res
+com.vitality.nutrition.app-jetified-emoji2-views-helper-1.4.0-34 /Users/apple/.gradle/caches/transforms-3/6261533b52f7797aff0a6d1daebd9fee/transformed/jetified-emoji2-views-helper-1.4.0/res
+com.vitality.nutrition.app-jetified-annotation-experimental-1.4.0-35 /Users/apple/.gradle/caches/transforms-3/6301ee55f3cba68644b09bb19219a7d1/transformed/jetified-annotation-experimental-1.4.0/res
+com.vitality.nutrition.app-lifecycle-runtime-2.7.0-36 /Users/apple/.gradle/caches/transforms-3/6808adf9cd297753a53aed9c2b19974b/transformed/lifecycle-runtime-2.7.0/res
+com.vitality.nutrition.app-jetified-foundation-layout-release-37 /Users/apple/.gradle/caches/transforms-3/69a5111830ae8630daccf4280350d86b/transformed/jetified-foundation-layout-release/res
+com.vitality.nutrition.app-sqlite-framework-2.4.0-38 /Users/apple/.gradle/caches/transforms-3/6f701fae339f15ac7a7d3d1e3ddea70d/transformed/sqlite-framework-2.4.0/res
+com.vitality.nutrition.app-jetified-lifecycle-livedata-core-ktx-2.7.0-39 /Users/apple/.gradle/caches/transforms-3/70a36356a24f59283fca22b6482de893/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.vitality.nutrition.app-appcompat-1.6.1-40 /Users/apple/.gradle/caches/transforms-3/7b6f2a0b8419ad1b70a48aef4af6c6b5/transformed/appcompat-1.6.1/res
+com.vitality.nutrition.app-jetified-runtime-release-41 /Users/apple/.gradle/caches/transforms-3/7baa19dc499cc45d005a6d226c62e968/transformed/jetified-runtime-release/res
+com.vitality.nutrition.app-jetified-activity-1.8.2-42 /Users/apple/.gradle/caches/transforms-3/7e46b9d3cd458775dd2013a28379df12/transformed/jetified-activity-1.8.2/res
+com.vitality.nutrition.app-jetified-animation-core-release-43 /Users/apple/.gradle/caches/transforms-3/837eed7e4ed3bb45882cb2ad52225e41/transformed/jetified-animation-core-release/res
+com.vitality.nutrition.app-jetified-emoji2-1.4.0-44 /Users/apple/.gradle/caches/transforms-3/84c7b390fdb7f3c022cdf39f036946bb/transformed/jetified-emoji2-1.4.0/res
+com.vitality.nutrition.app-jetified-hilt-navigation-1.1.0-45 /Users/apple/.gradle/caches/transforms-3/85841c23f8e76d4c395a722f806f1bbc/transformed/jetified-hilt-navigation-1.1.0/res
+com.vitality.nutrition.app-jetified-ui-tooling-preview-release-46 /Users/apple/.gradle/caches/transforms-3/8908984aeff3a959e3824e5101485c59/transformed/jetified-ui-tooling-preview-release/res
+com.vitality.nutrition.app-jetified-savedstate-1.2.1-47 /Users/apple/.gradle/caches/transforms-3/8ba1cdb7fcaeda75246613524b27151b/transformed/jetified-savedstate-1.2.1/res
+com.vitality.nutrition.app-sqlite-2.4.0-48 /Users/apple/.gradle/caches/transforms-3/8bce7a677a148e4bc33ede03aa2816d1/transformed/sqlite-2.4.0/res
+com.vitality.nutrition.app-jetified-startup-runtime-1.1.1-49 /Users/apple/.gradle/caches/transforms-3/8ea7dbb2c231b41ae2b1b278a53157bf/transformed/jetified-startup-runtime-1.1.1/res
+com.vitality.nutrition.app-jetified-datastore-preferences-1.0.0-50 /Users/apple/.gradle/caches/transforms-3/949688a119f12af078103c1bfeb31e62/transformed/jetified-datastore-preferences-1.0.0/res
+com.vitality.nutrition.app-jetified-ui-geometry-release-51 /Users/apple/.gradle/caches/transforms-3/99e616cafe7f993c3a7cfa021adfce8e/transformed/jetified-ui-geometry-release/res
+com.vitality.nutrition.app-core-runtime-2.2.0-52 /Users/apple/.gradle/caches/transforms-3/a02bbcbe704d1902744ed243a711c711/transformed/core-runtime-2.2.0/res
+com.vitality.nutrition.app-jetified-ui-tooling-data-release-53 /Users/apple/.gradle/caches/transforms-3/a165b01fa9920a68ae7f5c09c1d7d89d/transformed/jetified-ui-tooling-data-release/res
+com.vitality.nutrition.app-jetified-hilt-navigation-compose-1.1.0-54 /Users/apple/.gradle/caches/transforms-3/af63e94cbe15d338ed0921ce1fc9d06f/transformed/jetified-hilt-navigation-compose-1.1.0/res
+com.vitality.nutrition.app-jetified-activity-compose-1.8.2-55 /Users/apple/.gradle/caches/transforms-3/bade1e51fc851e246068d7b62c191f3b/transformed/jetified-activity-compose-1.8.2/res
+com.vitality.nutrition.app-jetified-lifecycle-viewmodel-compose-2.7.0-56 /Users/apple/.gradle/caches/transforms-3/bf58dd6902b4cdbc0454585064435efc/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/res
+com.vitality.nutrition.app-jetified-animation-release-57 /Users/apple/.gradle/caches/transforms-3/c12674bf1de7ce29294d3c66071fd07e/transformed/jetified-animation-release/res
+com.vitality.nutrition.app-jetified-activity-ktx-1.8.2-58 /Users/apple/.gradle/caches/transforms-3/cbff33a8a107d2cf21b0d09711c9f830/transformed/jetified-activity-ktx-1.8.2/res
+com.vitality.nutrition.app-navigation-common-ktx-2.7.7-59 /Users/apple/.gradle/caches/transforms-3/d9f934e5728603f88f7dd8afadb2339f/transformed/navigation-common-ktx-2.7.7/res
+com.vitality.nutrition.app-lifecycle-livedata-core-2.7.0-60 /Users/apple/.gradle/caches/transforms-3/e5988ca087d865b7942c6f001c95f167/transformed/lifecycle-livedata-core-2.7.0/res
+com.vitality.nutrition.app-jetified-profileinstaller-1.3.1-61 /Users/apple/.gradle/caches/transforms-3/e8bb0e542f475e15444f435cc24f7e7e/transformed/jetified-profileinstaller-1.3.1/res
+com.vitality.nutrition.app-navigation-common-2.7.7-62 /Users/apple/.gradle/caches/transforms-3/eb27b538b330fd48e5bf06ce3fc5ce8c/transformed/navigation-common-2.7.7/res
+com.vitality.nutrition.app-jetified-datastore-1.0.0-63 /Users/apple/.gradle/caches/transforms-3/efaf65f7e8b596751dbd42d86f8798c6/transformed/jetified-datastore-1.0.0/res
+com.vitality.nutrition.app-coordinatorlayout-1.1.0-64 /Users/apple/.gradle/caches/transforms-3/f0b6bf704df7019b8f25818bc9760439/transformed/coordinatorlayout-1.1.0/res
+com.vitality.nutrition.app-jetified-ui-text-release-65 /Users/apple/.gradle/caches/transforms-3/f1e8b01c43f7bb1186013ed4eeecca0a/transformed/jetified-ui-text-release/res
+com.vitality.nutrition.app-cardview-1.0.0-66 /Users/apple/.gradle/caches/transforms-3/f8feeb739ecf5518fc7b8bacb6773774/transformed/cardview-1.0.0/res
+com.vitality.nutrition.app-navigation-runtime-2.7.7-67 /Users/apple/.gradle/caches/transforms-3/fb8200645854df7d931bdd398c9c7ca8/transformed/navigation-runtime-2.7.7/res
+com.vitality.nutrition.app-dev-68 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/build/generated/res/resValues/dev/debug
+com.vitality.nutrition.app-packageDevDebugResources-69 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/build/intermediates/incremental/devDebug/packageDevDebugResources/merged.dir
+com.vitality.nutrition.app-packageDevDebugResources-70 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/build/intermediates/incremental/devDebug/packageDevDebugResources/stripped.dir
+com.vitality.nutrition.app-merged_res-71 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/build/intermediates/merged_res/devDebug
+com.vitality.nutrition.app-debug-72 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/src/debug/res
+com.vitality.nutrition.app-dev-73 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/src/dev/res
+com.vitality.nutrition.app-devDebug-74 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/src/devDebug/res
+com.vitality.nutrition.app-main-75 /Users/apple/Ai-Assisted_Coding/Smart meal planner and Nutrition tracker/FrontEnd-Mobile_android/app/src/main/res

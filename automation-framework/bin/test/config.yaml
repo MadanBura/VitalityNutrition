@@ -1,0 +1,9 @@
+env: "staging"
+baseUrl: "https://staging.api.example.com"
+uiUrl: "https://staging.example.com"
+browser: "chrome"
+headless: true
+timeout: 10
+dbUrl: "jdbc:postgresql://localhost:5432/testdb"
+dbUser: "postgres"
+dbPassword: "password"

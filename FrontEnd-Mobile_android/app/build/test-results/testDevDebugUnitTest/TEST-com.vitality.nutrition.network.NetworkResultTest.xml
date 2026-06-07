@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vitality.nutrition.network.NetworkResultTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-07T15:47:24" hostname="Madan.local" time="0.054">
+  <properties/>
+  <testcase name="testHttpExceptionParsing" classname="com.vitality.nutrition.network.NetworkResultTest" time="0.053"/>
+  <testcase name="testIOExceptionMapping" classname="com.vitality.nutrition.network.NetworkResultTest" time="0.0"/>
+  <testcase name="testSocketTimeoutExceptionMapping" classname="com.vitality.nutrition.network.NetworkResultTest" time="0.0"/>
+  <testcase name="testHttpExceptionFallback" classname="com.vitality.nutrition.network.NetworkResultTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

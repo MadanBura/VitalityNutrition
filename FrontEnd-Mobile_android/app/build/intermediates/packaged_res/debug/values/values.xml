@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#22C55E</color>
+    <string name="app_name">Vitality Nutrition</string>
+    <style name="Theme.VitalityNutrition" parent="Theme.Material3.DayNight.NoActionBar"/>
+</resources>

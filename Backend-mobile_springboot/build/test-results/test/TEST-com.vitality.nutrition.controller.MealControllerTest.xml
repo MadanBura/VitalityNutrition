@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vitality.nutrition.controller.MealControllerTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-07T15:37:19" hostname="Madan.local" time="0.064">
+  <properties/>
+  <testcase name="testLogMealNullDate()" classname="com.vitality.nutrition.controller.MealControllerTest" time="0.032"/>
+  <testcase name="testLogMealSuccess()" classname="com.vitality.nutrition.controller.MealControllerTest" time="0.014"/>
+  <testcase name="testLogMealInvalidCalories()" classname="com.vitality.nutrition.controller.MealControllerTest" time="0.009"/>
+  <testcase name="testLogMealEmptyTitle()" classname="com.vitality.nutrition.controller.MealControllerTest" time="0.008"/>
+  <system-out><![CDATA[2026-06-07T21:07:19.191+05:30  INFO 42286 --- [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.vitality.nutrition.controller.MealControllerTest]: MealControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-07T21:07:19.193+05:30  INFO 42286 --- [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.vitality.nutrition.VitalityNutritionApplication for test class com.vitality.nutrition.controller.MealControllerTest
+Hibernate: select ml1_0.id,ml1_0.calories,ml1_0.carb_grams,ml1_0.date,ml1_0.fat_grams,ml1_0.meal_type,ml1_0.protein_grams,ml1_0.serving_multiplier,ml1_0.title,ml1_0.user_id from meal_logs ml1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: insert into users (email,name,password,role,id) values (?,?,?,?,default)
+Hibernate: select ml1_0.id,ml1_0.calories,ml1_0.carb_grams,ml1_0.date,ml1_0.fat_grams,ml1_0.meal_type,ml1_0.protein_grams,ml1_0.serving_multiplier,ml1_0.title,ml1_0.user_id from meal_logs ml1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: insert into users (email,name,password,role,id) values (?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0 where u1_0.email=?
+Hibernate: insert into meal_logs (calories,carb_grams,date,fat_grams,meal_type,protein_grams,serving_multiplier,title,user_id,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select ml1_0.id,ml1_0.calories,ml1_0.carb_grams,ml1_0.date,ml1_0.fat_grams,ml1_0.meal_type,ml1_0.protein_grams,ml1_0.serving_multiplier,ml1_0.title,ml1_0.user_id from meal_logs ml1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: insert into users (email,name,password,role,id) values (?,?,?,?,default)
+Hibernate: select ml1_0.id,ml1_0.calories,ml1_0.carb_grams,ml1_0.date,ml1_0.fat_grams,ml1_0.meal_type,ml1_0.protein_grams,ml1_0.serving_multiplier,ml1_0.title,ml1_0.user_id from meal_logs ml1_0
+Hibernate: select u1_0.id,u1_0.email,u1_0.name,u1_0.password,u1_0.role from users u1_0
+Hibernate: insert into users (email,name,password,role,id) values (?,?,?,?,default)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

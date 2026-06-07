@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.vitality.nutrition.app-mergeDebugResources-70:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "/Users/apple/.gradle/caches/transforms-3/7b6f2a0b8419ad1b70a48aef4af6c6b5/transformed/appcompat-1.6.1/res/values-watch-v20/values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,5,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,214,385",
+                        "endLines": "4,7,10",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "209,380,553"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vitality.nutrition.exception.GlobalExceptionHandlerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-06-07T15:37:19" hostname="Madan.local" time="0.001">
+  <properties/>
+  <testcase name="testHandleGeneralException()" classname="com.vitality.nutrition.exception.GlobalExceptionHandlerTest" time="0.0"/>
+  <testcase name="testHandleIllegalArgumentException()" classname="com.vitality.nutrition.exception.GlobalExceptionHandlerTest" time="0.0"/>
+  <testcase name="testHandleBadCredentialsException()" classname="com.vitality.nutrition.exception.GlobalExceptionHandlerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

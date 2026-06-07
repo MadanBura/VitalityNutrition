@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;MODE=MySQL
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+
+jwt:
+  secret: YzN2dFpYSnBkR2x5ZEdWeUtITmxZM0psZEc5eVpXNXJjM0JoZEdVZ2FXNWpiR2xuYlhObFkyeDFkR2xrY3c9PQ==
+  expiration: 86400000
